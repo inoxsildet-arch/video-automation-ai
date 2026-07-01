@@ -1,0 +1,35 @@
+# ==== Pastas geradas em tempo de execução ====
+videos_processados/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.m4a
+RELATORIO_COMPLETO.txt
+
+# ==== Ambiente Python ====
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==== Modelos e cache baixados automaticamente ====
+.cache/
+*.pt
+*.bin
+
+# ==== Editor / IDE ====
+.vscode/
+.idea/
+*.swp
+
+# ==== Sistema Operacional ====
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ==== Chaves e segredos ====
+.env
+*.key

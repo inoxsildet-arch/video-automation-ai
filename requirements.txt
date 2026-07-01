@@ -1,0 +1,8 @@
+# Download de vídeos
+yt-dlp>=2024.1.0
+
+# Transcrição de áudio (IA)
+openai-whisper>=20231117
+
+# Análise de conteúdo via Google Gemini
+google-generativeai>=0.5.0
